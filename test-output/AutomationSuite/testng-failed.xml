@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [AutomationSuite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="listenerImplementation.ListenerClass"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="framework.PersonalInformationest">
+        <methods>
+          <include name="infoTest"/>
+          <include name="loginTest"/>
+          <include name="log"/>
+          <include name="browserSetup"/>
+        </methods>
+      </class> <!-- framework.PersonalInformationest -->
+      <class name="framework.CartTest">
+        <methods>
+          <include name="loginTest"/>
+          <include name="cartTest"/>
+          <include name="browserSetup"/>
+          <include name="log"/>
+        </methods>
+      </class> <!-- framework.CartTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [AutomationSuite] -->

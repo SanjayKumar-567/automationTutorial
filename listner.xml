@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationSuite">
+<listeners>
+        <listener class-name="listenerImplementation.ListenerClass"/>
+    </listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="framework.AddingProductToCartTest"/>
+       <class name="framework.CartTest"/>
+        <class name="framework.PersonalInformationest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

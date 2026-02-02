@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Default suite has Started]]>
+    </line>
+    <line>
+      <![CDATA[test is Started]]>
+    </line>
+    <line>
+      <![CDATA[test is successfully executed]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-10-28T17:51:58 IST" name="Default suite" finished-at="2025-10-28T17:52:09 IST" duration-ms="10635">
+    <groups>
+    </groups>
+    <test started-at="2025-10-28T17:51:58 IST" name="Default test" finished-at="2025-10-28T17:52:09 IST" duration-ms="10635">
+      <class name="framework.TestRunner">
+        <test-method is-config="true" signature="browserSetup()[pri:0, instance:framework.TestRunner@672872e1]" started-at="2025-10-28T17:51:55 IST" name="browserSetup" finished-at="2025-10-28T17:51:58 IST" duration-ms="3445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetup -->
+        <test-method signature="test()[pri:0, instance:framework.TestRunner@672872e1]" started-at="2025-10-28T17:51:59 IST" name="test" finished-at="2025-10-28T17:52:09 IST" duration-ms="10536" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[test is Started]]>
+            </line>
+            <line>
+              <![CDATA[test is successfully executed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- test -->
+      </class> <!-- framework.TestRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
